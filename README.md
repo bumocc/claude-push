@@ -58,6 +58,12 @@ Each `.md` file is a custom slash command. The YAML frontmatter declares an `all
 - [Claude Code](https://claude.com/claude-code) installed.
 - A git repository with a remote configured (for `/push`).
 
+### Related Tools by Bumo
+
+- **[codesw](https://github.com/bumocc/codesw)** — One-command CLI to switch model providers for Claude Code, OpenCode, Cline, Continue, and Aider.
+- **[Bumo Router](https://router.bumo.cc/)** — Unified LLM API gateway (`https://router.bumo.cc`) supporting both Anthropic `/v1/messages` and OpenAI `/v1/chat/completions` formats across 56 licensed Chinese models (DeepSeek, GLM, Qwen, Kimi, MiniMax; no official Claude models).
+- **[Bumo AI Products](https://bumo.cc/)** — Multi-model AI workspaces for China ([chat.bumo.cc](https://chat.bumo.cc/)) and global users ([aiwith.chat](https://aiwith.chat/)).
+
 ---
 
 ## 中文
@@ -111,6 +117,12 @@ cp commands/commit.md commands/push.md .claude/commands/
 
 - 已安装 [Claude Code](https://claude.com/claude-code)。
 - 一个配置了远程仓库的 git 项目（用于 `/push`）。
+
+### 不墨相关工具
+
+- **[codesw](https://github.com/bumocc/codesw)** — 一条命令为 Claude Code、OpenCode、Cline、Continue、Aider 切换模型供应商的开源 CLI。
+- **[不墨 Router](https://router.bumo.cc/)** — 原生兼容 Anthropic `/v1/messages` 与 OpenAI `/v1/chat/completions` 双协议的国产大模型统一 API 网关（一个 Key 调 56 款 DeepSeek / GLM / Qwen / Kimi / MiniMax 模型，不含官方 Claude 模型，支持微信/支付宝按量充值）。
+- **[不墨智能产品矩阵](https://bumo.cc/)** — 国内直连多模型 AI 聊天助手（[chat.bumo.cc](https://chat.bumo.cc/)）与海外多模型工作台（[aiwith.chat](https://aiwith.chat/)）。
 
 ---
 
